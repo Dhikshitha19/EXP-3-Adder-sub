@@ -18,9 +18,12 @@ half_add_sub.v	Arithmetic-circuit RTL
 half_add_sub_tb.v	Stimulus and VCD generation
 
 ### Verilog Program
-```
+```<img width="1917" height="1078" alt="Screenshot 2026-11-21 110904" src="https://github.com/user-attachments/assets/d80082df-3c8e-4915-bc3e-d86cd8109373" />
+
 ```
 ### Testbench Program
+<img width="1917" height="1078" alt="Screenshot 2026-11-21 110916" src="https://github.com/user-attachments/assets/437b5408-32e0-4d69-8c79-ef762034f086" />
+
 
 
 ### Truth Table
@@ -84,6 +87,7 @@ The Half Adder and Half Subtractor were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ### Output
+<img width="1917" height="1017" alt="Screenshot 2026-11-30 110727" src="https://github.com/user-attachments/assets/0e01103d-b759-4a2d-a3f9-c898a3d6a641" />
 
 
 ### Viva-Voce Questions
